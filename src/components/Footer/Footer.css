@@ -1,0 +1,44 @@
+.footer{
+  width: 100%;
+  background: #fff8f0;
+  color: #f0ecec;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.footer h2{
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #070707; /* cafe theme color */
+  letter-spacing: 1px;
+}
+
+.footer p{
+  font-size: 15px;
+  margin: 6px 0;
+  color: #0c0c0c;
+}
+
+/* hover effect */
+.footer p:hover{
+  color: #f5c16c;
+  transition: 0.3s;
+}
+
+/* responsive design */
+@media (max-width:768px){
+
+  .footer{
+    padding: 30px 15px;
+  }
+
+  .footer h2{
+    font-size: 22px;
+  }
+
+  .footer p{
+    font-size: 14px;
+  }
+
+}

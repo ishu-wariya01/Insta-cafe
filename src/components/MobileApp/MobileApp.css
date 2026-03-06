@@ -1,0 +1,93 @@
+.mobile-app {
+  width: 100%;
+  min-height: 60vh;
+  background: linear-gradient(135deg, #6b3e26, #c97b3d);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 60px 20px;
+  color: white;
+}
+
+/* Heading */
+.mobile-app h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* Description */
+.mobile-app p {
+  font-size: 18px;
+  max-width: 500px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+/* Button */
+.mobile-app button {
+  padding: 14px 35px;
+  font-size: 18px;
+  border: none;
+  border-radius: 30px;
+  background: white;
+  color: #6b3e26;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.mobile-app button:hover {
+  background: #f5e1d2;
+  transform: translateY(-3px);
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Tablet Responsive */
+@media (max-width: 768px) {
+
+  .mobile-app {
+    padding: 50px 20px;
+  }
+
+  .mobile-app h2 {
+    font-size: 32px;
+  }
+
+  .mobile-app p {
+    font-size: 16px;
+  }
+
+  .mobile-app button {
+    font-size: 16px;
+    padding: 12px 28px;
+  }
+
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+
+  .mobile-app {
+    padding: 40px 15px;
+  }
+
+  .mobile-app h2 {
+    font-size: 26px;
+  }
+
+  .mobile-app p {
+    font-size: 15px;
+  }
+
+  .mobile-app button {
+    width: 100%;
+    max-width: 250px;
+  }
+
+}

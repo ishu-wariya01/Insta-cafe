@@ -1,0 +1,127 @@
+.checkout {
+  width: 90%;
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  font-family: "Poppins", sans-serif;
+}
+
+/* Title */
+.checkout h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #5a2d0c;
+}
+
+/* Back Button */
+.back-btn {
+  background: #6b3e26;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #8b4e2f;
+}
+
+/* Form Layout */
+.checkout form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 25px;
+}
+
+/* Input Fields */
+.checkout input,
+.checkout textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.checkout input:focus,
+.checkout textarea:focus {
+  border-color: #6b3e26;
+  box-shadow: 0 0 0 2px rgba(107,62,38,0.1);
+}
+
+/* Address Field Full Width */
+.checkout textarea {
+  grid-column: span 2;
+  resize: none;
+  min-height: 90px;
+}
+
+/* Checkout Button */
+.checkout button {
+  grid-column: span 2;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #6b3e26;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.checkout button:hover {
+  background: #8b4e2f;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+
+  .checkout {
+    padding: 25px;
+  }
+
+  .checkout h2 {
+    font-size: 26px;
+  }
+
+  .checkout form {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout textarea {
+    grid-column: span 1;
+  }
+
+  .checkout button {
+    grid-column: span 1;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+
+  .checkout {
+    width: 95%;
+    margin: 60px auto;
+    padding: 20px;
+  }
+
+  .checkout h2 {
+    font-size: 22px;
+  }
+
+  .checkout input,
+  .checkout textarea {
+    font-size: 14px;
+  }
+
+}

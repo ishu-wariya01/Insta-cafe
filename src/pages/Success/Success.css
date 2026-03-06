@@ -1,0 +1,98 @@
+/* Full page container */
+
+.success{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#fff8f0,#ffe9d6);
+  padding:20px;
+}
+
+
+/* Success card */
+
+.success-box{
+  background:white;
+  padding:50px 40px;
+  border-radius:16px;
+  text-align:center;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+  max-width:400px;
+  width:100%;
+  animation:popup 0.5s ease;
+}
+
+
+/* Title */
+
+.success-box h1{
+  font-size:32px;
+  color:#2ecc71;
+  margin-bottom:15px;
+}
+
+
+/* Text */
+
+.success-box p{
+  font-size:16px;
+  color:#555;
+  margin-bottom:30px;
+}
+
+
+/* Button */
+
+.success-box button{
+  padding:12px 25px;
+  border:none;
+  border-radius:8px;
+  background:#ff6b35;
+  color:white;
+  font-size:16px;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+
+/* Button hover */
+
+.success-box button:hover{
+  background:#e85a2a;
+  transform:scale(1.05);
+}
+
+
+/* Animation */
+
+@keyframes popup{
+  from{
+    transform:scale(0.8);
+    opacity:0;
+  }
+  to{
+    transform:scale(1);
+    opacity:1;
+  }
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width:600px){
+
+  .success-box{
+    padding:35px 25px;
+  }
+
+  .success-box h1{
+    font-size:24px;
+  }
+
+  .success-box p{
+    font-size:14px;
+  }
+
+}

@@ -1,0 +1,109 @@
+/* MAIN MENU SECTION */
+
+.menu{
+width:100%;
+padding:80px 8%;
+background:#f9f9f9;
+text-align:center;
+}
+
+/* TITLE */
+
+.menu h2{
+font-size:36px;
+margin-bottom:40px;
+color:#333;
+font-weight:600;
+}
+
+/* GRID LAYOUT */
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+/* MENU CARD */
+
+.menu-card{
+background:white;
+border-radius:12px;
+padding:20px;
+box-shadow:0 4px 15px rgba(0,0,0,0.08);
+transition:0.3s;
+cursor:pointer;
+}
+
+/* CARD HOVER EFFECT */
+
+.menu-card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* IMAGE */
+
+.menu-card img{
+width:100%;
+height:180px;
+object-fit:cover;
+border-radius:10px;
+margin-bottom:15px;
+}
+
+/* ITEM NAME */
+
+.menu-card h3{
+font-size:20px;
+margin-bottom:8px;
+color:#222;
+}
+
+/* PRICE */
+
+.menu-card p{
+font-size:18px;
+font-weight:600;
+color:#c59d5f;
+margin-bottom:15px;
+}
+
+/* BUTTON */
+
+.menu-card button{
+padding:10px 20px;
+border:none;
+border-radius:25px;
+background:#c59d5f;
+color:white;
+font-size:15px;
+cursor:pointer;
+transition:0.3s;
+}
+
+/* BUTTON HOVER */
+
+.menu-card button:hover{
+background:#b48b4d;
+transform:scale(1.05);
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.menu{
+padding:60px 5%;
+}
+
+.menu h2{
+font-size:28px;
+}
+
+.menu-card img{
+height:160px;
+}
+
+}
